@@ -38,6 +38,3 @@ Traditional cross-chain solutions move assets between chains through locking and
 - **Cross-Chain Yield**: Optimize yields by automatically moving funds to best opportunities
 - **Shared Collateral**: Use collateral on one chain to borrow on another
 - **Omnichain Governance**: Vote with tokens regardless of which chain they're on
-│                                                           │
-└──────────────────────────────────────────────────────────┘
-```
